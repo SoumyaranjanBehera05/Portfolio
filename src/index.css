@@ -1,0 +1,10 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-page{
+    background-color: rgba(53, 107, 107, 0.683);
+    height: 100%;
+    width: 100%;
+}

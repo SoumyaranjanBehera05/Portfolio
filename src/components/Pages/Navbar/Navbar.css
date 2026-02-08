@@ -1,0 +1,22 @@
+.main-div{
+    height: 75px;
+    width: 100%;
+    background-color: rgb(13, 124, 139);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    color: whitesmoke;
+}
+.part-1{
+    margin-right: 400px;
+}
+.ul-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+ li{
+    margin-left: 20px;
+    list-style: none;
+ }

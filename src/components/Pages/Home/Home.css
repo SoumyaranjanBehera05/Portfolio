@@ -1,0 +1,40 @@
+.maindiv {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, blueviolet, cyan);
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+img {
+    height: 350px;
+    width: 350px;
+    margin:100px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    border: 4px solid blue;
+    box-shadow: 0 0 80px rgb(111, 34, 184);
+    outline: none;
+}
+
+.subdiv-2 {
+    padding: 50px;
+}
+
+.sub-2 {
+    padding: 10px;
+}
+
+button {
+    padding: 9px;
+    border-radius: 12px;
+    border: none;
+    background-color: rgba(11, 47, 48, 0.479);
+}
+button:hover{
+    background-color: rgba(11, 47, 48, 0.904);;
+}

@@ -1,0 +1,11 @@
+.parent-div{
+    height: 100vh;
+    background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+.sub-div2>h1,p{
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}

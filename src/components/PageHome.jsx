@@ -1,8 +1,8 @@
-import ParentHome from "./Pages/Home/ParentHome"
-import Navbar from "./Pages/Navbar/Navbar"
+import ParentHome from "./Home/ParentHome"
+import Navbar from "./Navbar/Navbar"
 import '../index.css'
-import About from "./Pages/About/About"
-import ServiceHome from "./Pages/services/ServiceHome"
+import About from "./About/About"
+import ServiceHome from "./services/ServiceHome"
 
 const PageHome = ()=>{
     const nav=["Home","About","Services","Skills","Project","concat"]

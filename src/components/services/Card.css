@@ -1,0 +1,23 @@
+.parent-container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.container {
+    height: 350px;
+    width: 350px;
+    background-color: rebeccapurple;
+    border: none;
+    border-radius: 9px;
+    padding: 30px;
+}
+.parent>.child{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}

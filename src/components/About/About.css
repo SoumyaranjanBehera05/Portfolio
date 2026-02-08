@@ -1,6 +1,6 @@
 .parent-div{
     height: 100vh;
-    background-color: antiquewhite;
+    background: linear-gradient(135deg,cyan, blueviolet);
     display: flex;
     align-items: center;
     padding: 50px;
